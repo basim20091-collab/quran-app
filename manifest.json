@@ -1,0 +1,20 @@
+{
+  "name": "القرآن الكريم - تلاوة وأذكار",
+  "short_name": "القرآن الكريم",
+  "description": "تطبيق شامل للقرآن الكريم قراءة واستماع أوفلاين، أذكار، مواقيت الصلاة، أحاديث ومسبحة إلكترونية",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#0f5132",
+  "theme_color": "#0f5132",
+  "dir": "rtl",
+  "lang": "ar",
+  "icons": [
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
